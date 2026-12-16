@@ -1,0 +1,20 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,100uF 10V,CP_Radial_D5.0mm_P2.00mm,155.0,-104.0,0.0,top
+D1,BAT85,D_DO-35_SOD27_P7.62mm_Horizontal,137.81,-102.4,0.0,top
+D2,BAT85,D_DO-35_SOD27_P7.62mm_Horizontal,137.81,-105.6,0.0,top
+D3,BUSY,LED_D3.0mm,136.27,-97.0,0.0,top
+H1,M2.5,MountingHole_2.7mm_M2.5,103.5,-83.5,0.0,top
+H2,M2.5,MountingHole_2.7mm_M2.5,161.5,-83.5,0.0,top
+H3,M2.5,MountingHole_2.7mm_M2.5,103.5,-111.5,0.0,top
+H4,M2.5,MountingHole_2.7mm_M2.5,161.5,-111.5,0.0,top
+J1,RP2350-PiZero 40 pin (socket 2x20),PinSocket_2x20_P2.54mm_Vertical,132.5,-111.5,180.0,bottom
+J2,DB9 maschio (cavo SP-400),DSUB-9_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm,132.5,-88.48,180.0,top
+J3,5V display (RTD2660),JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,156.0,-94.0,0.0,top
+J4,Debug/test,PinHeader_1x03_P2.54mm_Vertical,147.0,-103.54,0.0,top
+R1,2k2,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,105.72,-104.56,0.0,top
+R2,47k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,116.72,-104.56,0.0,top
+R3,220,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,127.72,-104.56,0.0,top
+R4,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,143.81,-97.0,0.0,top
+SW1,COLOR,SW_PUSH_6mm,106.25,-97.25,0.0,top
+SW2,NEW,SW_PUSH_6mm,116.25,-97.25,0.0,top
+SW3,SAVE,SW_PUSH_6mm,126.25,-97.25,0.0,top

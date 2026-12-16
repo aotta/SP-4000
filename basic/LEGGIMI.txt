@@ -1,0 +1,12 @@
+Listati del manuale SP-400 (edizione australiana, SC-3000), trascritti dalla scansione.
+
+DEMO1..DEMO4: programmi dell'Appendice A (pagine 23-26).
+E01..E18: esempi dei capitoli sui codici di controllo e sui comandi grafici (pagine 11-21).
+
+Note:
+- Gli esempi di una sola riga (C, H, M, P, X...) sono comandi grafici: vanno usati dopo
+  LPRINT CHR$(18) (modo grafico); con A o CHR$(17) si torna al modo testo.
+- DEMO1 riga 990: "(N-1*15)" e' riportato come nel manuale (N non e' mai assegnata).
+- DEMO1 riga 1120 stampa il simbolo di percentuale.
+- Nel manuale la lettera Z delle variabili (ZA, ZS, ZT, Z1, Z3) e' stampata barrata: e' una normale Z.
+- Colori (manuale): 0 nero, 1 rosso, 2 verde, 3 blu.

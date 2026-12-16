@@ -1,0 +1,12 @@
+SP400_DiskBASIC_boot.sf7 - disco AVVIABILE: Disk BASIC 1.1p + programmi originali + listati SP-400
+SP400_BASIC.sf7 - solo disco dati SF-7000 con i listati del manuale SP-400 (tokenizzati)
+
+Uso: avviare il Disk BASIC dal suo disco, poi inserire questo come disco dati.
+  FILES            elenco file
+  LOAD "DEMO1"     carica (poi RUN)
+
+File: DEMO1 (Pi graph), DEMO2 (Plotting ability), DEMO3 (Globe), DEMO4 (Hilbert),
+      E01CHR8 ... E18XHORZ (esempi dei comandi, stesso ordine dei .bas)
+
+Rigenerare / aggiungere al disco Disk BASIC (un solo disco avviabile):
+  python3 make_sf7.py OUT.sf7 ../basic/DEMO1_PI_GRAPH.bas=DEMO1 ... --base DISKBASIC.sf7

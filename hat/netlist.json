@@ -1,0 +1,230 @@
+{
+ "root": "13c37cbe-dfb6-4c63-a552-aa31c147f76a",
+ "parts": [
+  {
+   "ref": "J1",
+   "fp": "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical",
+   "value": "RP2350-PiZero 40 pin (socket 2x20)",
+   "uuid": "08976f4e-663f-4581-9983-7586e62933be",
+   "pinnets": {
+    "1": "+3V3",
+    "2": "+5V",
+    "3": "NC",
+    "4": "+5V",
+    "5": "NC",
+    "6": "GND",
+    "7": "NC",
+    "8": "DBG_TX",
+    "9": "GND",
+    "10": "DATA_IN",
+    "11": "BUSY_GP",
+    "12": "NC",
+    "13": "NC",
+    "14": "GND",
+    "15": "NC",
+    "16": "LED_BUSY",
+    "17": "+3V3",
+    "18": "NC",
+    "19": "NC",
+    "20": "GND",
+    "21": "NC",
+    "22": "NC",
+    "23": "NC",
+    "24": "NC",
+    "25": "GND",
+    "26": "NC",
+    "27": "NC",
+    "28": "NC",
+    "29": "SW_COLORE",
+    "30": "GND",
+    "31": "SW_NUOVO",
+    "32": "NC",
+    "33": "SW_SALVA",
+    "34": "GND",
+    "35": "NC",
+    "36": "NC",
+    "37": "NC",
+    "38": "NC",
+    "39": "GND",
+    "40": "NC"
+   }
+  },
+  {
+   "ref": "J2",
+   "fp": "Connector_Dsub:DSUB-9_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm",
+   "value": "DB9 maschio (cavo SP-400)",
+   "uuid": "dd01a38c-6680-465e-996f-15d2e539e2bf",
+   "pinnets": {
+    "1": "NC",
+    "2": "DB9_BUSY",
+    "3": "DB9_DATA",
+    "4": "DB9_BUSY",
+    "5": "NC",
+    "6": "GND",
+    "7": "NC",
+    "8": "NC",
+    "9": "GND",
+    "SH": "GND"
+   }
+  },
+  {
+   "ref": "R1",
+   "fp": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+   "value": "2k2",
+   "uuid": "dd268e86-e15c-43f0-a613-5e26ecba355f",
+   "pinnets": {
+    "1": "DB9_DATA",
+    "2": "DATA_IN"
+   }
+  },
+  {
+   "ref": "R2",
+   "fp": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+   "value": "47k",
+   "uuid": "a425e326-de65-497a-9c3c-8295503da235",
+   "pinnets": {
+    "1": "DATA_IN",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "D1",
+   "fp": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+   "value": "BAT85",
+   "uuid": "73322242-0b11-48c2-8a83-69b3cd756f88",
+   "pinnets": {
+    "1": "+3V3",
+    "2": "DATA_IN"
+   }
+  },
+  {
+   "ref": "D2",
+   "fp": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+   "value": "BAT85",
+   "uuid": "7feb1609-bae7-48ff-b609-7c45efe5746f",
+   "pinnets": {
+    "1": "DATA_IN",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "R3",
+   "fp": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+   "value": "220",
+   "uuid": "402442f9-a60b-4871-8928-3d0c1d4315a5",
+   "pinnets": {
+    "1": "BUSY_GP",
+    "2": "DB9_BUSY"
+   }
+  },
+  {
+   "ref": "SW1",
+   "fp": "Button_Switch_THT:SW_PUSH_6mm",
+   "value": "COLORE",
+   "uuid": "39ee96f6-9832-4a16-9d37-a1a66d86000c",
+   "pinnets": {
+    "1": "SW_COLORE",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "SW2",
+   "fp": "Button_Switch_THT:SW_PUSH_6mm",
+   "value": "NUOVO FOGLIO (lungo: reset 6805)",
+   "uuid": "71780f9d-adf6-4e80-83cf-e24dca8d008f",
+   "pinnets": {
+    "1": "SW_NUOVO",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "SW3",
+   "fp": "Button_Switch_THT:SW_PUSH_6mm",
+   "value": "SALVA PDF (lungo: + BMP)",
+   "uuid": "75c9cd37-250d-4b82-b7a0-48df945923fe",
+   "pinnets": {
+    "1": "SW_SALVA",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "R4",
+   "fp": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+   "value": "1k",
+   "uuid": "812c5ab8-adb3-48ee-8f81-a060c1f2f1bd",
+   "pinnets": {
+    "1": "LED_BUSY",
+    "2": "LED_BUSY_A"
+   }
+  },
+  {
+   "ref": "D3",
+   "fp": "LED_THT:LED_D3.0mm",
+   "value": "BUSY giallo 3mm",
+   "uuid": "5205e102-a9f6-4de1-8d66-7590ada87898",
+   "pinnets": {
+    "1": "GND",
+    "2": "LED_BUSY_A"
+   }
+  },
+  {
+   "ref": "J3",
+   "fp": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+   "value": "5V display (RTD2660)",
+   "uuid": "867beefc-67f5-4fb3-b934-5d93d88875a5",
+   "pinnets": {
+    "1": "+5V",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "C1",
+   "fp": "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
+   "value": "100uF 10V",
+   "uuid": "5acc3b44-c4b1-4598-a344-f025c1805796",
+   "pinnets": {
+    "1": "+5V",
+    "2": "GND"
+   }
+  },
+  {
+   "ref": "J4",
+   "fp": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+   "value": "Debug/test",
+   "uuid": "90ba0189-4a85-40b3-88d7-8d9a01ac6d5b",
+   "pinnets": {
+    "1": "GND",
+    "2": "DBG_TX",
+    "3": "DATA_IN"
+   }
+  },
+  {
+   "ref": "H1",
+   "fp": "MountingHole:MountingHole_2.7mm_M2.5",
+   "value": "M2.5",
+   "uuid": "8ad5ce8e-de16-4d2b-abb6-86b030e2ddc8",
+   "pinnets": {}
+  },
+  {
+   "ref": "H2",
+   "fp": "MountingHole:MountingHole_2.7mm_M2.5",
+   "value": "M2.5",
+   "uuid": "87d24d23-f634-4b79-9b53-bb823f9f4656",
+   "pinnets": {}
+  },
+  {
+   "ref": "H3",
+   "fp": "MountingHole:MountingHole_2.7mm_M2.5",
+   "value": "M2.5",
+   "uuid": "379a9f3f-fb42-4f9d-9e7e-c71768554aaf",
+   "pinnets": {}
+  },
+  {
+   "ref": "H4",
+   "fp": "MountingHole:MountingHole_2.7mm_M2.5",
+   "value": "M2.5",
+   "uuid": "3acb7cbb-125e-4229-b583-5bf83ee48470",
+   "pinnets": {}
+  }
+ ]
+}
