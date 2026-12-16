@@ -5,7 +5,7 @@ Si collega alla porta stampante dell'SC-3000 con il cavo originale (DB9) e diseg
 foglio in tempo reale su un display HDMI, invece che su carta. I disegni e i listati
 si salvano su microSD in PDF, BMP e testo.
 
-Il cuore dell'emulazione è **sp400emu** di
+Il cuore dell'emulazione è [**sp400emu**](https://github.com/fabiodl/sp400emu) di
 **Fabio Dalla Libera**: esegue la vera ROM dell'HD6805 del plotter. Qui è portato su
 una **Waveshare RP2350-PiZero** con un HAT dedicato e un case stampato in 3D.
 
@@ -76,7 +76,7 @@ di 30°, e la PiZero con l'HAT sta in una "gobba" sul retro. Istruzioni di monta
 ![Case montato (rendering)](docs/img/case_render.png)
 
 ## Riconoscimenti e licenze
-- **sp400emu** di Fabio Dalla Libera (GPL-3.0): emulazione del plotter.
+- [**sp400emu**](https://github.com/fabiodl/sp400emu) di Fabio Dalla Libera (GPL-3.0): emulazione del plotter.
 - **m68emu** (Apache-2.0) in `firmware/emu/`.
 - **PicoDVI** di Luke Wren (BSD-3-Clause) in `firmware/libdvi/`, con maschere dei pin a 64 bit per la RP2350B.
 - **FatFs** di ChaN in `firmware/fatfs/`.
